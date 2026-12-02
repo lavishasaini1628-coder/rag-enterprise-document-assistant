@@ -1,0 +1,33 @@
+ENTERPRISE IT INCIDENT & SLA MANAGEMENT POLICY (v2.4)
+
+1. SEVERITY LEVELS & RESPONSE SLAS
+
+Severity 1 (Critical):
+A complete production outage affecting all users. The response SLA is 15 minutes.
+The resolution SLA is 2 hours. Escalate immediately to the Incident Commander.
+
+Severity 2 (High):
+A major feature is degraded and no workaround is available.
+The response SLA is 30 minutes. The resolution SLA is 4 hours.
+
+Severity 3 (Medium):
+A minor issue occurs and an available workaround exists.
+The response SLA is 4 hours. The resolution SLA is 24 hours.
+
+Severity 4 (Low):
+Cosmetic bugs or general inquiries.
+The response SLA is 1 business day. The resolution SLA is 5 business days.
+
+2. DATA PRIVACY & LOG RETENTION
+
+All application audit logs must be retained for 90 days in hot storage
+and 1 year in cold archival storage.
+
+Personally Identifiable Information (PII), such as customer email addresses
+and phone numbers, must be masked before ingestion into analytics pipelines.
+
+3. INCIDENT COMMUNICATION
+
+The Incident Commander coordinates updates during a Severity 1 incident.
+The support team must record the incident severity, start time, owner,
+actions taken, and resolution time in the incident tracking system.
